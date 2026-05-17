@@ -1,86 +1,189 @@
-export default function PanameraWeddingWebsite() { return ( <div className="min-h-screen bg-black text-white font-sans overflow-hidden"> <section className="relative min-h-screen flex items-end" style={{ backgroundImage: "url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d?q=80&w=1600&auto=format&fit=crop')", backgroundSize: 'cover', backgroundPosition: 'center', }} > <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-black/10" />
+<!DOCTYPE html><html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panamera Wedding</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }body {
+  background: #000;
+  color: white;
+  overflow-x: hidden;
+}
 
-<div className="relative z-10 w-full p-6 pb-10">
-      <div className="max-w-md mx-auto">
-        <p className="uppercase tracking-[0.35em] text-xs text-gray-300 mb-3">
-          Luxury Wedding Car
-        </p>
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.8)),
+  url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1600&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
 
-        <h1 className="text-5xl font-bold leading-tight mb-4">
-          Panamera Wedding
-        </h1>
+.hero-content {
+  max-width: 700px;
+}
 
-        <p className="text-gray-200 text-base leading-relaxed mb-7">
-          Elegancki transport ślubny Porsche Panamera. Styl, komfort i wyjątkowa oprawa najważniejszego dnia.
-        </p>
+.logo {
+  width: 280px;
+  margin-bottom: 30px;
+  border-radius: 20px;
+}
 
-        <div className="flex gap-3">
-          <button className="bg-white text-black px-5 py-3 rounded-2xl font-semibold shadow-xl w-full">
-            Rezerwacja
-          </button>
+h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+}
 
-          <button className="border border-white/30 backdrop-blur-sm px-5 py-3 rounded-2xl font-semibold w-full">
-            Instagram
-          </button>
-        </div>
-      </div>
-    </div>
-  </section>
+p {
+  color: #d0d0d0;
+  line-height: 1.7;
+  font-size: 18px;
+}
 
-  <section className="bg-zinc-950 px-6 py-12">
-    <div className="max-w-md mx-auto">
-      <h2 className="text-3xl font-bold mb-8">
-        Co oferujemy
-      </h2>
+.buttons {
+  margin-top: 35px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
 
-      <div className="space-y-5">
-        <div className="bg-zinc-900 border border-white/5 rounded-3xl p-5 shadow-2xl">
-          <h3 className="text-xl font-semibold mb-2">Porsche Panamera</h3>
-          <p className="text-gray-400 leading-relaxed text-sm">
-            Luksusowa limuzyna z wyjątkowym wyglądem i eleganckim wnętrzem.
-          </p>
-        </div>
+.btn {
+  padding: 15px 28px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+  display: inline-block;
+}
 
-        <div className="bg-zinc-900 border border-white/5 rounded-3xl p-5 shadow-2xl">
-          <h3 className="text-xl font-semibold mb-2">Profesjonalna obsługa</h3>
-          <p className="text-gray-400 leading-relaxed text-sm">
-            Punktualność, wysoka kultura i dbałość o każdy detal realizacji.
-          </p>
-        </div>
+.btn-white {
+  background: white;
+  color: black;
+}
 
-        <div className="bg-zinc-900 border border-white/5 rounded-3xl p-5 shadow-2xl">
-          <h3 className="text-xl font-semibold mb-2">Dekoracje ślubne</h3>
-          <p className="text-gray-400 leading-relaxed text-sm">
-            Możliwość przygotowania indywidualnych dekoracji i dodatków.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
+.btn-white:hover {
+  background: #ddd;
+}
 
-  <section className="bg-black px-6 py-12">
-    <div className="max-w-md mx-auto">
-      <div className="rounded-[2rem] overflow-hidden mb-8 shadow-2xl border border-white/10">
-        <img
-          src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?q=80&w=1600&auto=format&fit=crop"
-          alt="Panamera"
-          className="w-full h-64 object-cover"
-        />
-      </div>
+.btn-outline {
+  border: 1px solid white;
+  color: white;
+}
 
-      <h2 className="text-3xl font-bold mb-4 leading-tight">
-        Stwórz wyjątkową oprawę swojego ślubu
-      </h2>
+.btn-outline:hover {
+  background: white;
+  color: black;
+}
 
-      <p className="text-gray-400 leading-relaxed mb-8">
-        Panamera Wedding to połączenie nowoczesnej elegancji i luksusowego charakteru, który idealnie wpisuje się w wyjątkowe uroczystości.
-      </p>
+section {
+  padding: 80px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
 
-      <button className="w-full bg-white text-black py-4 rounded-2xl font-bold text-lg shadow-2xl">
-        Skontaktuj się
-      </button>
-    </div>
-  </section>
+h2 {
+  text-align: center;
+  font-size: 38px;
+  margin-bottom: 50px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+  gap: 20px;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 18px;
+  height: 350px;
+  object-fit: cover;
+}
+
+.offer {
+  background: #111;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+}
+
+.offer h3 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.offer p {
+  margin-bottom: 12px;
+}
+
+footer {
+  padding: 40px 20px;
+  text-align: center;
+  color: #888;
+  border-top: 1px solid #222;
+}
+
+@media(max-width:768px){
+  h1 {
+    font-size: 34px;
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+
+  .logo {
+    width: 220px;
+  }
+}
+
+  </style>
+</head>
+<body>  <div class="hero">
+    <div class="hero-content">
+      <img class="logo" src="https://i.imgur.com/7wT6GFi.jpeg" alt="Panamera Wedding">
+      <h1>Panamera Wedding</h1>
+      <p>
+        Luksusowy biały Porsche Panamera do ślubu.
+        Elegancja, prestiż i wyjątkowy styl na Wasz najważniejszy dzień.
+      </p><div class="buttons">
+    <a class="btn btn-white" href="tel:+48798293907">📞 Zadzwoń</a>
+    <a class="btn btn-outline" href="https://www.instagram.com/panamerawedding" target="_blank">Instagram</a>
+  </div>
 </div>
 
-) }
+  </div>  <section>
+    <h2>Galeria</h2><div class="gallery">
+  <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=1200&auto=format&fit=crop">
+  <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?q=80&w=1200&auto=format&fit=crop">
+  <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?q=80&w=1200&auto=format&fit=crop">
+</div>
+
+  </section>  <section>
+    <div class="offer">
+      <h3>Oferta</h3>
+      <p>✔ Porsche Panamera 2022</p>
+      <p>✔ Dekoracja ślubna auta</p>
+      <p>✔ Kierowca</p>
+      <p>✔ Dojazd do kościoła / sali</p>
+      <p>✔ Sesje zdjęciowe</p>
+      <p>✔ Obsługa Kraków i okolice</p><div class="buttons" style="margin-top:30px;">
+    <a class="btn btn-white" href="tel:+48798293907">798 293 907</a>
+  </div>
+</div>
+
+  </section>  <footer>
+    © 2026 Panamera Wedding • Kraków
+  </footer></body>
+</html>
